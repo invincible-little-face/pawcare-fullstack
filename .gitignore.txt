@@ -1,0 +1,13 @@
+# 前端
+node_modules/
+.expo/
+*.log
+
+# 后端
+.venv/
+__pycache__/
+*.pyc
+
+# 环境变量（极其重要）
+.env
+.env.local
